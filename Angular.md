@@ -12,3 +12,18 @@ Many products on Catalog page (4 images)
 ![image](https://github.com/user-attachments/assets/31db3cce-f7cf-43f9-b001-e918f791859d)
 ![image](https://github.com/user-attachments/assets/81a4bff6-865a-4d23-b8b0-aeb4d4f12974)
 ![image](https://github.com/user-attachments/assets/b135d3b0-3340-4016-a5da-a4697b5408c8)
+
+Clicked on Heads button
+![image](https://github.com/user-attachments/assets/45845bbd-47e2-4295-9d98-53d8e7dd0516)
+
+Clicked on Arms button
+![image](https://github.com/user-attachments/assets/25663ac6-39d6-44b4-84ba-579091747aca)
+
+Clicked on Torsos button
+![image](https://github.com/user-attachments/assets/d36739ad-5eba-4c70-b4d8-4a076c1bda48)
+
+Clicked on Bases button
+![image](https://github.com/user-attachments/assets/a70f1745-471a-4ef6-9d19-06dff118b8bf)
+
+Clicked on All button
+![image](https://github.com/user-attachments/assets/c13ac0ad-a9d6-4df7-a0ec-4f68163d7354)
