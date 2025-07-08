@@ -32,5 +32,7 @@ Clicked on All button
 null value added as 2nd array item in component.ts file. But safe navigation operator not added in template, component.html file
 ![image](https://github.com/user-attachments/assets/692fd3da-63fe-4c05-b28d-332a8c9ed178)
 
+using global styles for button, product name
+![image](https://github.com/user-attachments/assets/604c4cba-d770-4939-a7b4-da64580c04cd)
 
 
