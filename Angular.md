@@ -27,3 +27,10 @@ Clicked on Bases button
 
 Clicked on All button
 ![image](https://github.com/user-attachments/assets/c13ac0ad-a9d6-4df7-a0ec-4f68163d7354)
+
+
+null value added as 2nd array item in component.ts file. But safe navigation operator not added in template, component.html file
+![image](https://github.com/user-attachments/assets/692fd3da-63fe-4c05-b28d-332a8c9ed178)
+
+
+
