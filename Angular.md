@@ -35,4 +35,9 @@ null value added as 2nd array item in component.ts file. But safe navigation ope
 using global styles for button, product name
 ![image](https://github.com/user-attachments/assets/604c4cba-d770-4939-a7b4-da64580c04cd)
 
+global style 
+![image](https://github.com/user-attachments/assets/5b1c1d84-828c-4bd6-b5d6-e77a856ef1ac)
+
+css encapsulation to catalog component
+![image](https://github.com/user-attachments/assets/4141f8e6-e8d0-4b0f-9af0-f4e4eb55bd30)
 
