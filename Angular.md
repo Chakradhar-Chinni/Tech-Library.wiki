@@ -59,3 +59,5 @@ clicked Bases but url shows /Arms
 clicked Torsos and url also responds and shows Torsos
 <img width="1305" height="805" alt="image" src="https://github.com/user-attachments/assets/edf9f97c-ded4-4554-97f7-050fca48d88a" />
 
+Heads Catalog using [queryParams]
+<img width="1290" height="977" alt="image" src="https://github.com/user-attachments/assets/fbfca6f2-9dab-408e-b956-fcefe3457ffc" />
