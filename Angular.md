@@ -41,3 +41,11 @@ global style
 css encapsulation to catalog component
 ![image](https://github.com/user-attachments/assets/4141f8e6-e8d0-4b0f-9af0-f4e4eb55bd30)
 
+route localhost:4200/home
+<img width="1908" height="721" alt="image" src="https://github.com/user-attachments/assets/03f8ae0e-1543-4827-b46c-afe3bec950a5" />
+
+route localhost:4200/catalog
+<img width="1919" height="727" alt="image" src="https://github.com/user-attachments/assets/e0f1c68b-3191-455c-ae29-1b35c29b4031" />
+
+route localhost:4200/cart
+<img width="1919" height="523" alt="image" src="https://github.com/user-attachments/assets/2127a003-a21d-440f-9b1c-5ac58eee7d3a" />
