@@ -61,3 +61,8 @@ clicked Torsos and url also responds and shows Torsos
 
 Heads Catalog using [queryParams]
 <img width="1290" height="977" alt="image" src="https://github.com/user-attachments/assets/fbfca6f2-9dab-408e-b956-fcefe3457ffc" />
+
+
+routerLink for styling
+<img width="1285" height="790" alt="image" src="https://github.com/user-attachments/assets/a55139cf-dd1f-49f1-ab35-176180318ad3" />
+
