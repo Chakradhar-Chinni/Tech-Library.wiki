@@ -49,3 +49,13 @@ route localhost:4200/catalog
 
 route localhost:4200/cart
 <img width="1919" height="523" alt="image" src="https://github.com/user-attachments/assets/2127a003-a21d-440f-9b1c-5ac58eee7d3a" />
+
+route: catalog/arms
+<img width="1297" height="970" alt="image" src="https://github.com/user-attachments/assets/b53d67d0-551a-4cca-b5d8-c26de8643377" />
+
+clicked Bases but url shows /Arms
+<img width="1288" height="982" alt="image" src="https://github.com/user-attachments/assets/75683cb6-0ec1-40fe-a374-c904949ebd7f" />
+
+clicked Torsos and url also responds and shows Torsos
+<img width="1305" height="805" alt="image" src="https://github.com/user-attachments/assets/edf9f97c-ded4-4554-97f7-050fca48d88a" />
+
