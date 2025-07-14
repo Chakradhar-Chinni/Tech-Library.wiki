@@ -72,3 +72,10 @@ html sign in form
 ngModel for sign-in
 <img width="1303" height="778" alt="image" src="https://github.com/user-attachments/assets/a22a6e5b-aee4-4778-b777-a175e3649d24" />
 
+
+error message for invalid login
+<img width="1904" height="724" alt="image" src="https://github.com/user-attachments/assets/3727dfd7-ce1c-4bdf-91f4-4a9bca5774f3" />
+
+
+profile icon after user logged in
+<img width="1907" height="914" alt="image" src="https://github.com/user-attachments/assets/d42683ea-2f8a-4191-b826-d3253e6ced5c" />
