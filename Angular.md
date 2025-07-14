@@ -66,3 +66,9 @@ Heads Catalog using [queryParams]
 routerLink for styling
 <img width="1285" height="790" alt="image" src="https://github.com/user-attachments/assets/a55139cf-dd1f-49f1-ab35-176180318ad3" />
 
+html sign in form
+<img width="1312" height="739" alt="image" src="https://github.com/user-attachments/assets/ce1a19dc-a57c-4858-a986-8a06d4426acc" />
+
+ngModel for sign-in
+<img width="1303" height="778" alt="image" src="https://github.com/user-attachments/assets/a22a6e5b-aee4-4778-b777-a175e3649d24" />
+
