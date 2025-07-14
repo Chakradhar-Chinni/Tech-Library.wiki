@@ -74,8 +74,9 @@ ngModel for sign-in
 
 
 error message for invalid login
-<img width="1904" height="724" alt="image" src="https://github.com/user-attachments/assets/3727dfd7-ce1c-4bdf-91f4-4a9bca5774f3" />
+<img width="1918" height="987" alt="image" src="https://github.com/user-attachments/assets/54e42462-d7c5-4114-9bcc-b3cd607ef354" />
 
 
 profile icon after user logged in
-<img width="1907" height="914" alt="image" src="https://github.com/user-attachments/assets/d42683ea-2f8a-4191-b826-d3253e6ced5c" />
+<img width="1919" height="985" alt="image" src="https://github.com/user-attachments/assets/5713a680-e400-418d-9379-96cdfc932257" />
+
